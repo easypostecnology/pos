@@ -85,7 +85,7 @@ const ls = {
   del: k => { try { localStorage.removeItem(k); } catch (e) {} }
 };
 const S = {
-  url: ls.get('wd_url') || '', token: ls.get('wd_token') || '', user: JSON.parse(ls.get('wd_user') || 'null'),
+  url: ls.get('wd_url') || 'https://script.google.com/macros/s/AKfycbx8qqFqRmC5GNX4pCKjhW5bMY3Zcs1yPrZAieyf40xQgg_zh-NL-uU4JpKXesTdmaMJAA/exec', token: ls.get('wd_token') || '', user: JSON.parse(ls.get('wd_user') || 'null'),
   d: null, view: '', f: {rep: '', from: '', to: '', q: ''}, q: '', cart: {}, shopId: ls.get('wd_shop') || '', gps: 'off', busy: false
 };
 function toast(m, err) { const t = $('#toast'); t.textContent = m; t.className = err ? 'err' : ''; t.style.display = 'block'; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = 'none', err ? 4500 : 2200); }
